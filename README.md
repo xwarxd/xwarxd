@@ -2,7 +2,11 @@
 
 # Hi, I'm Sanskar
 
-I build Android and Windows apps for my own use, focusing on problems I run into while reading, translating, or staying organized. I also like improving existing apps by adding the features I wish they had.
+I enjoy exploring ideas through software and seeing how useful tools come together. This profile is a place for the apps and experiments I've worked on.
+
+Some of my tools focus on reading and translating content, while others are for notes, planning, or working with text. I have also worked on tools for controlling devices and using a computer from a phone.
+
+The projects here range from focused utilities to larger applications. Some build on existing open-source work, while others explore an idea on their own. You can find more details and downloads on each project's page.
 
 ## Built with
 
